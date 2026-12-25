@@ -6,10 +6,11 @@ began as a data visualization notebook and now includes a Streamlit dashboard
 for filtering, comparing, and downloading the data.
 
 ## Live demo
+---
 
-Run the app locally with the steps below, or deploy this repository to
-[Streamlit Community Cloud](https://streamlit.io/cloud) with `app.py` as the
-entry point.
+[Open the live dashboard](https://analysis-gender-gap-in-college-degrees.streamlit.app/) in
+
+![gif-demo](gender-gap-degree-gif.gif)
 
 ![gender-gap](image.png)
 
