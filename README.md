@@ -8,7 +8,7 @@ for filtering, comparing, and downloading the data.
 ## Live demo
 ---
 
-[Open the live dashboard](https://analysis-gender-gap-in-college-degrees.streamlit.app/) in
+[Open the live dashboard](https://analysis-gender-gap-in-college-degrees.streamlit.app/)
 
 ![gif-demo](gender-gap-degree-gif.gif)
 
